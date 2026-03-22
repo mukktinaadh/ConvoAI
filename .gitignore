@@ -1,0 +1,46 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+ENV/
+
+# Data and Models
+*.db
+*.sqlite3
+*.pkl
+chatbot.db
+
+# Environment Variables
+.env
+.env.local
+
+# IDE and Project Files
+.vscode/
+.idea/
+.DS_Store
+
+# PyTest Caching
+.pytest_cache/
+htmlcov/
+.coverage
+.tox/
+
+# Media & Exports
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.md
+!README.md
+!prd.md
+windows_setup_guide.md
+classification_report.json
+
+# Node Modules (if applicable later)
+node_modules/
+dist/
+build/

@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "intent": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good afternoon",
+        "Is anyone there?",
+        "Greetings"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Greetings! How may I assist you?"
+      ]
+    },
+    {
+      "intent": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Catch you later",
+        "Farewell",
+        "Have a good one"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later!",
+        "Bye! Let me know if you need anything else."
+      ]
+    },
+    {
+      "intent": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thanks a lot",
+        "I appreciate it"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Anytime!",
+        "Glad I could help!",
+        "My pleasure!"
+      ]
+    },
+    {
+      "intent": "capabilities",
+      "patterns": [
+        "What can you do?",
+        "How can you help me?",
+        "What are your features?",
+        "Tell me about yourself"
+      ],
+      "responses": [
+        "I am an AI assistant powered by NLP. I can chat with you, answer basic questions, and help you navigate this system.",
+        "I'm a virtual assistant. I can understand your intents and provide relevant responses!"
+      ]
+    },
+    {
+      "intent": "identity",
+      "patterns": [
+        "Who are you?",
+        "Are you human?",
+        "What is your name?",
+        "Are you a bot?"
+      ],
+      "responses": [
+        "I am ConvoAI, a helpful virtual assistant.",
+        "I am a chatbot created to assist you. I don't have a human name, but you can call me ConvoAI."
+      ]
+    },
+    {
+      "intent": "help",
+      "patterns": [
+        "I need help",
+        "Can you help me?",
+        "Help me",
+        "I'm stuck",
+        "Support"
+      ],
+      "responses": [
+        "Of course! What do you need help with?",
+        "I'm here to help. Could you provide more details?",
+        "Sure, please tell me what you are trying to do."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  convoai-backend:
+    build: .
+    ports:
+      - "8001:8001"
+    environment:
+      - OLLAMA_URL=http://host.docker.internal:11434/api/chat
+      - OLLAMA_MODEL=mistral
+      - CONFIDENCE_THRESHOLD=0.60
+      - DATABASE_URL=sqlite:///./chatbot.db
+    volumes:
+      - ./chatbot.db:/app/chatbot.db
+    restart: unless-stopped
+    networks:
+      - convoai-net
+
+  convoai-frontend:
+    image: python:3.12-slim
+    working_dir: /app/frontend
+    volumes:
+      - ./frontend:/app/frontend
+    ports:
+      - "3003:3003"
+    command: python -m http.server 3003
+    restart: unless-stopped
+    networks:
+      - convoai-net
+
+networks:
+  convoai-net:
+    driver: bridge
